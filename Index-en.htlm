@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gabriele Bellocchi – R&D & Innovation Consultant</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Consulting portfolio of Gabriele Bellocchi: R&D, innovation, advanced materials, open innovation and technology strategy." />
+  <style>
+    :root {
+      --bg: #f7f7fb;
+      --bg-alt: #ffffff;
+      --accent: #1f4f7b;
+      --accent-soft: #e3edf7;
+      --text: #222222;
+      --muted: #666666;
+      --card-radius: 12px;
+      --max-width: 960px;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrapper {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 16px 48px;
+    }
+    header {
+      background: linear-gradient(135deg, #ffffff, #e9f1fb);
+      border-bottom: 1px solid #dde3f0;
+      padding: 32px 0 40px;
+    }
+    header .wrapper {
+      padding-bottom: 0;
+    }
+    .hero {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    .hero-title {
+      font-size: 2.2rem;
+      margin: 0;
+    }
+    .hero-subtitle {
+      font-size: 1.1rem;
+      color: var(--muted);
+      max-width: 560px;
+    }
+    .hero-badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .hero-cta {
+      margin-top: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 20px;
+      border-radius: 999px;
+      border: none;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 0.95rem;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .lang-switch {
+      margin-left: auto;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .lang-switch a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      margin-left: 4px;
+    }
+    .section {
+      margin-top: 40px;
+    }
+    .section h2 {
+      font-size: 1.5rem;
+      margin-bottom: 8px;
+    }
+    .section p.lead {
+      color: var(--muted);
+      margin-top: 0;
+      margin-bottom: 16px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .card {
+      background: var(--bg-alt);
+      border-radius: var(--card-radius);
+      padding: 16px 18px;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.04);
+      border: 1px solid #e2e6f0;
+    }
+    .card h3 {
+      margin-top: 0;
+      margin-bottom: 4px;
+      font-size: 1.05rem;
+    }
+    .card p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+    ul.clean {
+      list-style: none;
+      padding-left: 0;
+      margin-top: 8px;
+    }
+    ul.clean li::before {
+      content: "• ";
+      color: var(--accent);
+    }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .badge {
+      font-size: 0.8rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .highlight {
+      font-weight: 600;
+      color: var(--accent);
+    }
+    .quote {
+      border-left: 3px solid var(--accent);
+      padding-left: 12px;
+      margin: 0;
+      color: var(--muted);
+      font-style: italic;
+      font-size: 0.95rem;
+    }
+    .contact-box {
+      background: var(--accent);
+      color: #ffffff;
+      border-radius: var(--card-radius);
+      padding: 20px 18px;
+      margin-top: 16px;
+    }
+    .contact-box a {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+    footer {
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-align: center;
+      padding: 24px 0 32px;
+    }
+    @media (min-width: 768px) {
+      .hero {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="wrapper">
+    <div class="hero">
+      <span class="hero-badge">R&D & Innovation Consulting</span>
+      <div class="lang-switch">
+        IT version:
+        <a href="index.html">Italiano</a>
+      </div>
+      <h1 class="hero-title">Gabriele Bellocchi</h1>
+      <div class="highlight">R&D, Innovation & Technology Strategy Consultant</div>
+      <p class="hero-subtitle">
+        I help companies and organizations turn research, technologies and ideas into concrete, sustainable and human-centred projects.
+      </p>
+      <a href="#contact" class="hero-cta">Let’s talk about your project</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrapper">
+
+  <!-- About -->
+  <section class="section" id="about">
+    <h2>About me</h2>
+    <p>
+      I am an R&D Senior Engineer with a background that combines <span class="highlight">physics, materials science,
+      innovation and leadership</span>. I hold a PhD in Physics and have solid experience in developing technologies for
+      power devices and advanced materials, with a strong focus on industrialization and reliability.
+    </p>
+    <p>
+      To bridge the gap between research and real-world applications, I completed a Master’s in Open Innovation
+      and Intellectual Property, working on how to turn scientific results into value for companies and people.
+    </p>
+    <p>
+      In parallel, I have held leadership roles within the Red Cross, including Vice President and Head of Innovation,
+      coordinating complex projects, networks of volunteers, educational programs and initiatives on social impact and
+      climate change.
+    </p>
+    <p>
+      Today, I bring this mix of technical, strategic and human skills to organizations that want to grow through
+      <span class="highlight">real innovation</span>, not just buzzwords.
+    </p>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="services">
+    <h2>Consulting areas</h2>
+    <p class="lead">I support you in a focused way on R&D, innovation, advanced materials and impact.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>R&D & Technology Strategy</h3>
+        <ul class="clean">
+          <li>Technology and product roadmaps</li>
+          <li>Technology scouting and trend analysis</li>
+          <li>Technical feasibility assessment</li>
+          <li>Alignment between research, business and time-to-market</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Innovation & Open Innovation</h3>
+        <ul class="clean">
+          <li>Internal innovation programs</li>
+          <li>Ideathons, challenges and “from idea to pilot” journeys</li>
+          <li>Partnerships with universities, startups and research centres</li>
+          <li>Methods to make innovation a continuous process</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Advanced Materials & Power Electronics</h3>
+        <ul class="clean">
+          <li>Critical review of R&D projects</li>
+          <li>Support on materials and power devices</li>
+          <li>From lab results to industrial applications</li>
+          <li>Value extraction from know-how and results</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Leadership, Non-profit & Impact</h3>
+        <ul class="clean">
+          <li>Programs for youth and volunteers</li>
+          <li>Social innovation and impact projects</li>
+          <li>Leadership and people engagement</li>
+          <li>Bringing non-profit practices into companies</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who I work with -->
+  <section class="section" id="who">
+    <h2>Who I work with</h2>
+    <p>
+      I work with organizations that want to level-up their research, innovation or impact:
+    </p>
+    <div class="badge-row">
+      <span class="badge">Tech SMEs</span>
+      <span class="badge">Deep-tech scale-ups & startups</span>
+      <span class="badge">Corporate & large organizations</span>
+      <span class="badge">Non-profit organizations</span>
+    </div>
+    <p>
+      Collaborations are designed to be <span class="highlight">flexible and compatible</span> with existing roles,
+      with special care for transparency and potential conflicts of interest.
+    </p>
+  </section>
+
+  <!-- How I can help -->
+  <section class="section" id="how">
+    <h2>How I can help</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>R&D projects</h3>
+        <p>Assess the feasibility, risks and potential of new R&D projects and emerging technologies.</p>
+      </div>
+      <div class="card">
+        <h3>Roadmaps & strategy</h3>
+        <p>Define technology roadmaps and priorities aligned with your business and resources.</p>
+      </div>
+      <div class="card">
+        <h3>Innovation programs</h3>
+        <p>Design ideathons, internal challenges, “idea → pilot” journeys and open innovation models.</p>
+      </div>
+      <div class="card">
+        <h3>Partnerships & IP</h3>
+        <p>Support collaborations with universities, startups and research centres, with attention to IP and value creation.</p>
+      </div>
+      <div class="card">
+        <h3>Impact projects</h3>
+        <p>Bring structure, data and innovation into youth programs, volunteering and social impact initiatives.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Track record -->
+  <section class="section" id="track-record">
+    <h2>Track record & numbers</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Research & patents</h3>
+        <ul class="clean">
+          <li>35+ scientific publications</li>
+          <li>24+ patents filed</li>
+          <li>Experience on power devices and technologies</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Leadership & impact</h3>
+        <ul class="clean">
+          <li>National roles within the Red Cross</li>
+          <li>Coordination of projects and volunteer networks</li>
+          <li>Programs on youth, climate and social innovation</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Awards</h3>
+        <ul class="clean">
+          <li>EMRS Student Award</li>
+          <li>Honours for civic and social engagement</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section" id="testimonials">
+    <h2>Testimonials</h2>
+    <div class="grid">
+      <div class="card">
+        <p class="quote">
+          “Gabriele brings a fresh, concrete and impact-oriented perspective, combining scientific rigour with genuine care for people.”
+        </p>
+        <p><strong>[Name Surname]</strong>, [Role, Organization]</p>
+      </div>
+      <div class="card">
+        <p class="quote">
+          “He has the rare ability to speak both the language of researchers and that of management.”
+        </p>
+        <p><strong>[Name Surname]</strong>, [Role, Company]</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <h2>Contact</h2>
+    <div class="contact-box">
+      <p>
+        If you’d like to understand how I can support you on a specific project, feel free to reach out:
+      </p>
+      <p>
+        📧 <strong><a href="mailto:your.email@example.com">
+        your.email@example.com</a></strong><br />
+        💼 <strong><a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener noreferrer">
+        LinkedIn profile</a></strong>
+      </p>
+      <p>
+        We can start with a <strong>30-minute exploratory call</strong>, with no obligation.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  © <span id="year"></span> Gabriele Bellocchi – R&D & Innovation Consulting
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
